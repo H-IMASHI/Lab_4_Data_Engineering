@@ -19,7 +19,7 @@ def run_job(name):
 
 @dag(
     dag_id="nyc_taxi_pipeline",
-    schedule=None,
+    schedule=timedelta(minutes=2),
     start_date=datetime(2024, 1, 1, tzinfo=timezone.utc),
     catchup=False,
     max_active_runs=1,
